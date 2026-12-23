@@ -1,4 +1,4 @@
-local CORRECT_KEY = "Empaxis-Free-wQw2wR"
+local CORRECT_KEY = "Empaxis-Free-zE2dua"
 local SCRIPT_RAW_URL = "https://raw.githubusercontent.com/WhyIW-TG/HoholWare/refs/heads/main/violete.lua"
 
 if game.CoreGui:FindFirstChild("HvH_Key_System") then
